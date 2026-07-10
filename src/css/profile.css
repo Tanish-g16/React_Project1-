@@ -1,0 +1,558 @@
+/* ==========================================
+   PROFILE PAGE
+========================================== */
+
+.profile-page{
+    width:100%;
+    min-height:100vh;
+    background:#f5f7fb;
+}
+
+/* ==========================================
+   BANNER
+========================================== */
+
+.profile-banner{
+    height:280px;
+    background:linear-gradient(135deg,#0d6efd,#4f8cff,#89b6ff);
+    position:relative;
+    overflow:hidden;
+}
+
+.profile-banner::before{
+    content:"";
+    position:absolute;
+    width:500px;
+    height:500px;
+    border-radius:50%;
+    background:rgba(255,255,255,.08);
+    top:-220px;
+    right:-120px;
+}
+
+.profile-banner::after{
+    content:"";
+    position:absolute;
+    width:300px;
+    height:300px;
+    border-radius:50%;
+    background:rgba(255,255,255,.05);
+    left:-80px;
+    bottom:-120px;
+}
+
+.profile-banner-overlay{
+    max-width:1400px;
+    margin:auto;
+    height:100%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    color:#fff;
+    padding:0 6%;
+    position:relative;
+    z-index:2;
+}
+
+.profile-banner-overlay h1{
+    font-size:46px;
+    font-weight:700;
+    margin-bottom:12px;
+}
+
+.profile-banner-overlay p{
+    font-size:18px;
+    opacity:.95;
+}
+
+/* ==========================================
+   CONTAINER
+========================================== */
+
+.profile-container{
+    max-width:1400px;
+    margin:-80px auto 60px;
+    padding:0 6%;
+    display:grid;
+    grid-template-columns:330px 1fr;
+    gap:35px;
+    position:relative;
+    z-index:5;
+}
+
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+.profile-sidebar{
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+}
+
+.profile-card{
+    background:#fff;
+    border-radius:20px;
+    padding:35px 25px;
+    text-align:center;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.profile-image{
+    width:130px;
+    height:130px;
+    margin:auto;
+    position:relative;
+}
+
+.profile-image svg{
+    width:100%;
+    height:100%;
+    color:#0d6efd;
+}
+
+.profile-image button{
+    position:absolute;
+    right:0;
+    bottom:5px;
+    width:42px;
+    height:42px;
+    border:none;
+    border-radius:50%;
+    background:#0d6efd;
+    color:#fff;
+    cursor:pointer;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    box-shadow:0 5px 15px rgba(13,110,253,.3);
+}
+
+.profile-card h2{
+    margin-top:20px;
+    color:#222;
+}
+
+.profile-card p{
+    color:#666;
+    margin:10px 0;
+}
+
+.profile-card span{
+    display:block;
+    color:#999;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+.edit-profile-btn{
+    width:100%;
+    height:48px;
+    border:none;
+    border-radius:12px;
+    background:#0d6efd;
+    color:#fff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.edit-profile-btn:hover{
+    background:#084db5;
+}
+
+/* ==========================================
+   MENU
+========================================== */
+
+.profile-menu{
+    background:#fff;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.menu-item{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:18px 22px;
+    cursor:pointer;
+    transition:.3s;
+    border-bottom:1px solid #eee;
+}
+
+.menu-item span{
+    flex:1;
+    margin-left:15px;
+    font-weight:500;
+    color:#444;
+}
+
+.menu-item svg{
+    color:#0d6efd;
+}
+
+.menu-item:hover{
+    background:#eef5ff;
+}
+
+.menu-item.active{
+    background:#0d6efd;
+}
+
+.menu-item.active span,
+.menu-item.active svg{
+    color:#fff;
+}
+
+.logout{
+    color:#dc3545;
+}
+
+.logout span{
+    color:#dc3545;
+}
+
+.logout svg{
+    color:#dc3545;
+}
+/* ==========================================
+   PROFILE CONTENT
+========================================== */
+
+.profile-content{
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+}
+
+.profile-section{
+    background:#fff;
+    border-radius:20px;
+    padding:30px;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.profile-section:hover{
+    transform:translateY(-3px);
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+
+.profile-section h2{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color:#222;
+    margin-bottom:25px;
+    font-size:24px;
+}
+
+.profile-section h2 svg{
+    color:#0d6efd;
+}
+
+/* ==========================================
+   PROFILE FORM
+========================================== */
+
+.profile-grid{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:22px;
+}
+
+.profile-input{
+    display:flex;
+    flex-direction:column;
+}
+
+.profile-input label{
+    margin-bottom:8px;
+    color:#555;
+    font-weight:600;
+}
+
+.profile-input input{
+    height:52px;
+    border:2px solid #e5e5e5;
+    border-radius:12px;
+    padding:0 15px;
+    background:#fafafa;
+    font-size:15px;
+    color:#333;
+    transition:.3s;
+}
+
+.profile-input input:focus{
+    border-color:#0d6efd;
+    background:#fff;
+    outline:none;
+}
+
+/* ==========================================
+   ACCOUNT STATS
+========================================== */
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.stat-card{
+    background:linear-gradient(135deg,#0d6efd,#4f8cff);
+    color:#fff;
+    padding:25px;
+    border-radius:16px;
+    text-align:center;
+    transition:.3s;
+}
+
+.stat-card:hover{
+    transform:translateY(-6px);
+}
+
+.stat-card svg{
+    font-size:34px;
+    margin-bottom:15px;
+}
+
+.stat-card h3{
+    font-size:32px;
+    margin-bottom:8px;
+}
+
+.stat-card p{
+    opacity:.95;
+}
+
+/* ==========================================
+   ADDRESS
+========================================== */
+
+.address-card{
+    border:2px solid #eee;
+    border-radius:16px;
+    padding:25px;
+    background:#fafafa;
+}
+
+.address-card h4{
+    color:#222;
+    margin-bottom:12px;
+}
+
+.address-card p{
+    color:#666;
+    line-height:1.7;
+    margin-bottom:8px;
+}
+
+.address-card button{
+    margin-top:20px;
+    background:#0d6efd;
+    color:#fff;
+    border:none;
+    border-radius:10px;
+    padding:12px 22px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.address-card button:hover{
+    background:#084db5;
+}
+
+/* ==========================================
+   RECENT ORDERS
+========================================== */
+
+.recent-orders{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+.recent-order{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    border:1px solid #eee;
+    border-radius:15px;
+    padding:18px;
+    transition:.3s;
+}
+
+.recent-order:hover{
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.recent-order img{
+    width:90px;
+    height:90px;
+    object-fit:cover;
+    border-radius:12px;
+}
+
+.recent-order div{
+    flex:1;
+}
+
+.recent-order h4{
+    color:#222;
+    margin-bottom:8px;
+}
+
+.recent-order p{
+    color:#777;
+}
+
+.delivered,
+.processing{
+    padding:8px 18px;
+    border-radius:30px;
+    color:#fff;
+    font-size:14px;
+    font-weight:600;
+}
+
+.delivered{
+    background:#28a745;
+}
+
+.processing{
+    background:#ff9800;
+}
+
+/* ==========================================
+   SETTINGS
+========================================== */
+
+.setting-row{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 0;
+    border-bottom:1px solid #eee;
+}
+
+.setting-row:last-child{
+    border-bottom:none;
+}
+
+.setting-row span{
+    color:#444;
+    font-weight:500;
+}
+
+.setting-row input{
+    transform:scale(1.3);
+    cursor:pointer;
+}
+
+/* ==========================================
+   SECURITY
+========================================== */
+
+.security-btn{
+    width:100%;
+    height:52px;
+    border:none;
+    margin-bottom:15px;
+    border-radius:12px;
+    background:#0d6efd;
+    color:#fff;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.security-btn:hover{
+    background:#084db5;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media(max-width:1200px){
+
+    .stats-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:992px){
+
+    .profile-container{
+        grid-template-columns:1fr;
+        margin-top:-40px;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .profile-banner{
+        height:220px;
+    }
+
+    .profile-banner-overlay h1{
+        font-size:34px;
+    }
+
+    .profile-grid{
+        grid-template-columns:1fr;
+    }
+
+    .stats-grid{
+        grid-template-columns:1fr;
+    }
+
+    .recent-order{
+        flex-direction:column;
+        text-align:center;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .profile-container{
+        padding:0 15px;
+    }
+
+    .profile-section{
+        padding:20px;
+    }
+
+    .profile-banner-overlay h1{
+        font-size:28px;
+    }
+
+    .profile-banner-overlay p{
+        font-size:15px;
+    }
+
+    .profile-card{
+        padding:25px 18px;
+    }
+
+    .profile-image{
+        width:100px;
+        height:100px;
+    }
+
+    .menu-item{
+        padding:16px;
+    }
+
+}

@@ -1,0 +1,525 @@
+/* =====================================================
+   ABOUT PAGE
+===================================================== */
+
+.about-page{
+    width:100%;
+    min-height:100vh;
+    background:#f8f9fb;
+    color:#222;
+}
+
+.container{
+    width:90%;
+    max-width:1400px;
+    margin:auto;
+}
+
+/* =====================================================
+   HERO
+===================================================== */
+
+.about-hero{
+    height:500px;
+    background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url("https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?w=1600")
+    center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.about-overlay{
+    max-width:800px;
+    color:#fff;
+}
+
+.about-overlay h1{
+    font-size:56px;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+.about-overlay p{
+    font-size:20px;
+    line-height:1.8;
+    opacity:.95;
+}
+
+/* =====================================================
+   STORY
+===================================================== */
+
+.about-story{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+    padding:80px 0;
+}
+
+.story-left span{
+    color:#0d6efd;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.story-left h2{
+    font-size:42px;
+    margin:20px 0;
+    line-height:1.3;
+}
+
+.story-left p{
+    color:#666;
+    line-height:1.9;
+    margin-bottom:20px;
+}
+
+.story-right img{
+    width:100%;
+    border-radius:20px;
+    box-shadow:0 20px 40px rgba(0,0,0,.15);
+}
+
+/* =====================================================
+   STATS
+===================================================== */
+
+.about-stats{
+    background:#0d6efd;
+    padding:70px 0;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.stat-box{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(10px);
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    color:#fff;
+    transition:.3s;
+}
+
+.stat-box:hover{
+    transform:translateY(-8px);
+    background:rgba(255,255,255,.15);
+}
+
+.stat-icon{
+    font-size:45px;
+    margin-bottom:20px;
+}
+
+.stat-box h2{
+    font-size:38px;
+    margin-bottom:10px;
+}
+
+/* =====================================================
+   WHY CHOOSE US
+===================================================== */
+
+.why-us{
+    padding:90px 0;
+}
+
+.section-title,
+.why-us h2{
+    text-align:center;
+    font-size:42px;
+    margin-bottom:15px;
+}
+
+.section-subtitle{
+    text-align:center;
+    color:#777;
+    margin-bottom:50px;
+    font-size:18px;
+}
+
+.feature-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+}
+
+.feature-card{
+    background:#fff;
+    padding:35px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.feature-card:hover{
+    transform:translateY(-10px);
+}
+
+.feature-icon{
+    width:80px;
+    height:80px;
+    margin:auto;
+    margin-bottom:20px;
+    border-radius:50%;
+    background:#eef5ff;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:34px;
+    color:#0d6efd;
+}
+
+.feature-card h3{
+    margin-bottom:15px;
+    color:#222;
+}
+
+.feature-card p{
+    color:#666;
+    line-height:1.8;
+}
+/* =====================================================
+   MISSION & VISION
+===================================================== */
+
+.mission-section{
+    padding:80px 0;
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:35px;
+}
+
+.mission-card{
+    background:#fff;
+    border-radius:20px;
+    padding:40px;
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+    transition:.35s;
+    border-top:5px solid #0d6efd;
+}
+
+.mission-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
+
+.mission-card h2{
+    font-size:30px;
+    color:#222;
+    margin-bottom:20px;
+}
+
+.mission-card p{
+    color:#666;
+    line-height:1.9;
+}
+
+/* =====================================================
+   TIMELINE
+===================================================== */
+
+.timeline-section{
+    background:#eef5ff;
+    padding:90px 0;
+}
+
+.timeline{
+    position:relative;
+    max-width:900px;
+    margin:60px auto 0;
+}
+
+.timeline::before{
+    content:"";
+    position:absolute;
+    left:50%;
+    top:0;
+    transform:translateX(-50%);
+    width:4px;
+    height:100%;
+    background:#0d6efd;
+}
+
+.timeline-item{
+    width:45%;
+    background:#fff;
+    padding:25px;
+    border-radius:18px;
+    margin-bottom:40px;
+    position:relative;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.timeline-item:nth-child(odd){
+    margin-right:auto;
+}
+
+.timeline-item:nth-child(even){
+    margin-left:auto;
+}
+
+.timeline-item::before{
+    content:"";
+    position:absolute;
+    top:28px;
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    background:#0d6efd;
+}
+
+.timeline-item:nth-child(odd)::before{
+    right:-46px;
+}
+
+.timeline-item:nth-child(even)::before{
+    left:-46px;
+}
+
+.timeline-item span{
+    display:inline-block;
+    background:#0d6efd;
+    color:#fff;
+    padding:6px 16px;
+    border-radius:30px;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.timeline-item h3{
+    margin-bottom:12px;
+    color:#222;
+}
+
+.timeline-item p{
+    color:#666;
+    line-height:1.8;
+}
+
+/* =====================================================
+   TEAM
+===================================================== */
+
+.team-section{
+    padding:90px 0;
+}
+
+.team-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.team-card{
+    background:#fff;
+    padding:35px;
+    text-align:center;
+    border-radius:20px;
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+    transition:.35s;
+}
+
+.team-card:hover{
+    transform:translateY(-10px);
+}
+
+.team-card img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:20px;
+    border:5px solid #eef5ff;
+}
+
+.team-card h3{
+    margin-bottom:10px;
+    color:#222;
+}
+
+.team-card p{
+    color:#0d6efd;
+    font-weight:600;
+}
+
+/* =====================================================
+   TESTIMONIALS
+===================================================== */
+
+.testimonial-section{
+    background:#fff;
+    padding:90px 0;
+}
+
+.testimonial-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+.testimonial-card{
+    background:#f8f9fb;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 10px 25px rgba(0,0,0,.06);
+    transition:.3s;
+}
+
+.testimonial-card:hover{
+    transform:translateY(-8px);
+}
+
+.testimonial-card p{
+    color:#555;
+    line-height:1.9;
+    font-style:italic;
+    margin-bottom:20px;
+}
+
+.testimonial-card h4{
+    color:#0d6efd;
+}
+
+/* =====================================================
+   CTA
+===================================================== */
+
+.about-cta{
+    background:linear-gradient(135deg,#0d6efd,#4f8cff);
+    color:#fff;
+    text-align:center;
+    padding:90px 20px;
+}
+
+.about-cta h2{
+    font-size:42px;
+    margin-bottom:20px;
+}
+
+.about-cta p{
+    max-width:700px;
+    margin:0 auto 35px;
+    line-height:1.9;
+    font-size:18px;
+}
+
+.shop-btn{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    padding:16px 40px;
+    border-radius:12px;
+    background:#fff;
+    color:#0d6efd;
+    text-decoration:none;
+    font-weight:700;
+    transition:.3s;
+}
+
+.shop-btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 15px 30px rgba(0,0,0,.15);
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media(max-width:1200px){
+
+    .feature-grid,
+    .stats-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .team-grid,
+    .testimonial-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:992px){
+
+    .about-story,
+    .mission-section{
+        grid-template-columns:1fr;
+    }
+
+    .timeline::before{
+        left:25px;
+    }
+
+    .timeline-item{
+        width:calc(100% - 60px);
+        margin-left:60px !important;
+    }
+
+    .timeline-item::before{
+        left:-44px !important;
+        right:auto !important;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .about-hero{
+        height:380px;
+    }
+
+    .about-overlay h1{
+        font-size:40px;
+    }
+
+    .feature-grid,
+    .stats-grid,
+    .team-grid,
+    .testimonial-grid{
+        grid-template-columns:1fr;
+    }
+
+    .section-title,
+    .why-us h2,
+    .about-cta h2{
+        font-size:32px;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .container{
+        width:92%;
+    }
+
+    .about-overlay h1{
+        font-size:30px;
+    }
+
+    .about-overlay p{
+        font-size:16px;
+    }
+
+    .story-left h2{
+        font-size:30px;
+    }
+
+    .mission-card,
+    .feature-card,
+    .team-card,
+    .testimonial-card,
+    .stat-box{
+        padding:25px;
+    }
+
+}

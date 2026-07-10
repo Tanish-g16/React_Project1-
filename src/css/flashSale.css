@@ -1,0 +1,1617 @@
+/* ==========================================
+   GOOGLE FONT
+========================================== */
+
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap");
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Poppins",sans-serif;
+}
+
+body{
+
+background:#f4f7fb;
+
+color:#111827;
+
+}
+
+/* ==========================================
+   MAIN
+========================================== */
+
+.flash-sale{
+
+width:100%;
+
+padding:40px 7%;
+
+background:#f5f7fb;
+
+overflow:hidden;
+
+}
+
+/* ==========================================
+   HERO
+========================================== */
+
+.sale-hero{
+
+display:grid;
+
+grid-template-columns:1fr 420px;
+
+gap:50px;
+
+align-items:center;
+
+background:linear-gradient(135deg,#2563eb,#1d4ed8,#3b82f6);
+
+padding:70px;
+
+border-radius:35px;
+
+color:#fff;
+
+margin-bottom:70px;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.sale-hero::before{
+
+content:"";
+
+position:absolute;
+
+width:420px;
+
+height:420px;
+
+background:rgba(255,255,255,.08);
+
+border-radius:50%;
+
+top:-160px;
+
+right:-120px;
+
+}
+
+.sale-hero::after{
+
+content:"";
+
+position:absolute;
+
+width:280px;
+
+height:280px;
+
+background:rgba(255,255,255,.08);
+
+border-radius:50%;
+
+bottom:-120px;
+
+left:-100px;
+
+}
+
+.sale-left{
+
+position:relative;
+
+z-index:2;
+
+}
+
+.sale-tag{
+
+display:inline-flex;
+
+align-items:center;
+
+gap:10px;
+
+padding:12px 22px;
+
+background:#ffffff;
+
+color:#ef4444;
+
+font-weight:700;
+
+border-radius:50px;
+
+margin-bottom:25px;
+
+font-size:15px;
+
+}
+
+.sale-left h1{
+
+font-size:58px;
+
+font-weight:800;
+
+line-height:1.2;
+
+margin-bottom:20px;
+
+}
+
+.sale-left p{
+
+font-size:18px;
+
+line-height:1.9;
+
+max-width:650px;
+
+margin-bottom:35px;
+
+opacity:.95;
+
+}
+
+.sale-left button{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+padding:18px 35px;
+
+background:#fff;
+
+color:#2563eb;
+
+font-size:17px;
+
+font-weight:700;
+
+border:none;
+
+border-radius:15px;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+.sale-left button:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 15px 30px rgba(0,0,0,.25);
+
+}
+
+/* ==========================================
+   COUNTDOWN
+========================================== */
+
+.sale-right{
+
+display:flex;
+
+justify-content:center;
+
+position:relative;
+
+z-index:2;
+
+}
+
+.countdown-card{
+
+width:100%;
+
+background:rgba(255,255,255,.18);
+
+backdrop-filter:blur(18px);
+
+padding:35px;
+
+border-radius:30px;
+
+border:1px solid rgba(255,255,255,.25);
+
+}
+
+.countdown-card h2{
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:12px;
+
+margin-bottom:30px;
+
+font-size:28px;
+
+}
+
+.timer{
+
+display:grid;
+
+grid-template-columns:repeat(4,1fr);
+
+gap:15px;
+
+}
+
+.timer div{
+
+background:#fff;
+
+color:#2563eb;
+
+padding:25px 10px;
+
+border-radius:18px;
+
+text-align:center;
+
+transition:.3s;
+
+}
+
+.timer div:hover{
+
+transform:translateY(-6px);
+
+}
+
+.timer h1{
+
+font-size:36px;
+
+font-weight:800;
+
+}
+
+.timer p{
+
+margin-top:8px;
+
+font-size:14px;
+
+font-weight:600;
+
+}
+
+/* ==========================================
+   CATEGORY
+========================================== */
+
+.sale-categories{
+
+margin-bottom:70px;
+
+}
+
+.sale-categories h2{
+
+font-size:36px;
+
+margin-bottom:30px;
+
+color:#111827;
+
+}
+
+.category-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+gap:20px;
+
+}
+
+.category-grid button{
+
+padding:18px;
+
+border:none;
+
+background:#fff;
+
+border-radius:18px;
+
+font-size:16px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.35s;
+
+box-shadow:0 8px 20px rgba(0,0,0,.06);
+
+}
+
+.category-grid button:hover{
+
+background:#2563eb;
+
+color:#fff;
+
+transform:translateY(-8px);
+
+}
+
+/* ==========================================
+   PRODUCTS
+========================================== */
+
+.flash-products{
+
+margin-bottom:80px;
+
+}
+
+.flash-products h2{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+font-size:38px;
+
+margin-bottom:40px;
+
+color:#111827;
+
+}
+
+.product-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(290px,1fr));
+
+gap:30px;
+
+}
+
+.flash-card{
+
+background:#fff;
+
+border-radius:25px;
+
+padding:22px;
+
+position:relative;
+
+overflow:hidden;
+
+box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+transition:.35s;
+
+}
+
+.flash-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.discount{
+
+position:absolute;
+
+top:18px;
+
+left:18px;
+
+background:#ef4444;
+
+color:#fff;
+
+padding:8px 16px;
+
+border-radius:50px;
+
+font-size:13px;
+
+font-weight:700;
+
+z-index:10;
+
+}
+
+.flash-card img{
+
+width:100%;
+
+height:260px;
+
+object-fit:contain;
+
+margin-top:25px;
+
+transition:.35s;
+
+}
+
+.flash-card:hover img{
+
+transform:scale(1.08);
+
+}
+
+.flash-card h5{
+
+margin-top:20px;
+
+color:#2563eb;
+
+font-size:15px;
+
+font-weight:600;
+
+}
+
+.flash-card h3{
+
+margin:10px 0;
+
+font-size:22px;
+
+color:#111827;
+
+line-height:1.4;
+
+}
+
+.rating{
+
+display:flex;
+
+align-items:center;
+
+gap:8px;
+
+color:#f59e0b;
+
+font-weight:600;
+
+margin-bottom:15px;
+
+}
+
+.price{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+margin-bottom:15px;
+
+}
+
+.price h2{
+
+font-size:28px;
+
+color:#111827;
+
+}
+
+.price del{
+
+font-size:18px;
+
+color:#94a3b8;
+
+}
+
+.stock{
+
+color:#dc2626;
+
+font-weight:700;
+
+margin-bottom:18px;
+
+}
+/* ==========================================
+   PROGRESS BAR
+========================================== */
+
+.progress-container{
+
+width:100%;
+
+height:10px;
+
+background:#e5e7eb;
+
+border-radius:50px;
+
+overflow:hidden;
+
+margin-bottom:25px;
+
+}
+
+.progress-bar{
+
+height:100%;
+
+background:linear-gradient(90deg,#ef4444,#f97316);
+
+border-radius:50px;
+
+animation:progressMove 2s ease-in-out;
+
+}
+
+@keyframes progressMove{
+
+from{
+
+width:0;
+
+}
+
+}
+
+/* ==========================================
+   CARD BUTTONS
+========================================== */
+
+.card-buttons{
+
+display:flex;
+
+gap:15px;
+
+margin-bottom:15px;
+
+}
+
+.cart-btn{
+
+flex:1;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+gap:10px;
+
+padding:15px;
+
+background:#2563eb;
+
+color:#fff;
+
+border:none;
+
+border-radius:15px;
+
+font-size:16px;
+
+font-weight:600;
+
+cursor:pointer;
+
+transition:.35s;
+
+box-shadow:0 10px 20px rgba(37,99,235,.25);
+
+}
+
+.cart-btn:hover{
+
+background:#1d4ed8;
+
+transform:translateY(-5px);
+
+}
+
+.wishlist-btn{
+
+width:60px;
+
+height:60px;
+
+border:none;
+
+background:#fff;
+
+border:2px solid #fecaca;
+
+border-radius:15px;
+
+color:#ef4444;
+
+font-size:22px;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+.wishlist-btn:hover{
+
+background:#ef4444;
+
+color:#fff;
+
+transform:rotate(12deg) scale(1.05);
+
+}
+
+.buy-btn{
+
+width:100%;
+
+padding:16px;
+
+background:linear-gradient(135deg,#f97316,#ea580c);
+
+border:none;
+
+border-radius:15px;
+
+color:#fff;
+
+font-size:17px;
+
+font-weight:700;
+
+cursor:pointer;
+
+transition:.35s;
+
+box-shadow:0 10px 25px rgba(249,115,22,.30);
+
+}
+
+.buy-btn:hover{
+
+transform:translateY(-5px);
+
+}
+
+/* ==========================================
+   SPECIAL DEAL
+========================================== */
+
+.special-deal{
+
+margin:90px 0;
+
+background:linear-gradient(135deg,#111827,#1e293b,#374151);
+
+padding:70px;
+
+border-radius:35px;
+
+color:#fff;
+
+text-align:center;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.special-deal::before{
+
+content:"";
+
+position:absolute;
+
+width:350px;
+
+height:350px;
+
+background:rgba(255,255,255,.05);
+
+border-radius:50%;
+
+top:-120px;
+
+right:-80px;
+
+}
+
+.special-deal::after{
+
+content:"";
+
+position:absolute;
+
+width:250px;
+
+height:250px;
+
+background:rgba(255,255,255,.05);
+
+border-radius:50%;
+
+bottom:-80px;
+
+left:-70px;
+
+}
+
+.deal-content{
+
+position:relative;
+
+z-index:2;
+
+}
+
+.deal-content h5{
+
+font-size:18px;
+
+letter-spacing:2px;
+
+margin-bottom:20px;
+
+color:#fbbf24;
+
+}
+
+.deal-content h1{
+
+font-size:52px;
+
+font-weight:800;
+
+margin-bottom:25px;
+
+}
+
+.deal-content p{
+
+max-width:700px;
+
+margin:auto;
+
+line-height:2;
+
+font-size:18px;
+
+margin-bottom:35px;
+
+opacity:.9;
+
+}
+
+.deal-content button{
+
+display:inline-flex;
+
+align-items:center;
+
+gap:12px;
+
+padding:18px 35px;
+
+border:none;
+
+border-radius:16px;
+
+background:#fff;
+
+color:#111827;
+
+font-size:17px;
+
+font-weight:700;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+.deal-content button:hover{
+
+transform:translateY(-5px);
+
+}
+
+/* ==========================================
+   TOP BRANDS
+========================================== */
+
+.top-brands{
+
+margin-bottom:80px;
+
+}
+
+.top-brands h2{
+
+font-size:36px;
+
+margin-bottom:35px;
+
+}
+
+.brands-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+
+gap:22px;
+
+}
+
+.brands-grid div{
+
+background:#fff;
+
+padding:28px;
+
+text-align:center;
+
+border-radius:20px;
+
+font-size:20px;
+
+font-weight:700;
+
+cursor:pointer;
+
+transition:.35s;
+
+box-shadow:0 10px 25px rgba(0,0,0,.06);
+
+}
+
+.brands-grid div:hover{
+
+background:#2563eb;
+
+color:#fff;
+
+transform:translateY(-8px);
+
+}
+
+/* ==========================================
+   BENEFITS
+========================================== */
+
+.benefits{
+
+margin-bottom:90px;
+
+}
+
+.benefits h2{
+
+font-size:36px;
+
+margin-bottom:40px;
+
+text-align:center;
+
+}
+
+.benefit-grid{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+
+gap:30px;
+
+}
+
+.benefit-card{
+
+background:#fff;
+
+padding:40px;
+
+border-radius:25px;
+
+text-align:center;
+
+font-size:45px;
+
+box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+transition:.35s;
+
+}
+
+.benefit-card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.benefit-card h3{
+
+font-size:24px;
+
+margin:18px 0;
+
+color:#111827;
+
+}
+
+.benefit-card p{
+
+font-size:15px;
+
+line-height:1.9;
+
+color:#64748b;
+
+}
+
+/* ==========================================
+   NEWSLETTER
+========================================== */
+
+.newsletter{
+
+background:linear-gradient(135deg,#2563eb,#1d4ed8);
+
+padding:70px;
+
+border-radius:35px;
+
+text-align:center;
+
+color:#fff;
+
+margin-bottom:80px;
+
+}
+
+.newsletter h1{
+
+font-size:46px;
+
+margin-bottom:20px;
+
+}
+
+.newsletter p{
+
+font-size:18px;
+
+line-height:1.8;
+
+margin-bottom:35px;
+
+opacity:.95;
+
+}
+
+.newsletter-box{
+
+display:flex;
+
+justify-content:center;
+
+gap:15px;
+
+max-width:750px;
+
+margin:auto;
+
+}
+
+.newsletter-box input{
+
+flex:1;
+
+padding:18px 22px;
+
+border:none;
+
+border-radius:15px;
+
+font-size:16px;
+
+outline:none;
+
+}
+
+.newsletter-box button{
+
+padding:18px 35px;
+
+background:#111827;
+
+color:#fff;
+
+border:none;
+
+border-radius:15px;
+
+font-size:16px;
+
+font-weight:700;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+.newsletter-box button:hover{
+
+background:#000;
+
+}
+/* ==========================================
+   FLOATING ANIMATIONS
+========================================== */
+
+@keyframes floatUp{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+@keyframes pulseGlow{
+
+0%{
+
+box-shadow:0 0 0 rgba(37,99,235,.3);
+
+}
+
+50%{
+
+box-shadow:0 0 35px rgba(37,99,235,.45);
+
+}
+
+100%{
+
+box-shadow:0 0 0 rgba(37,99,235,.3);
+
+}
+
+}
+
+@keyframes shine{
+
+0%{
+
+transform:translateX(-100%);
+
+}
+
+100%{
+
+transform:translateX(250%);
+
+}
+
+}
+
+@keyframes fadeIn{
+
+from{
+
+opacity:0;
+
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+/* ==========================================
+   HERO EFFECTS
+========================================== */
+
+.sale-left{
+
+animation:fadeIn .8s ease;
+
+}
+
+.sale-right{
+
+animation:fadeIn 1s ease;
+
+}
+
+.sale-left button{
+
+animation:pulseGlow 2.5s infinite;
+
+}
+
+.flash-card{
+
+animation:fadeIn .8s ease;
+
+}
+
+.flash-card::before{
+
+content:"";
+
+position:absolute;
+
+top:0;
+
+left:-100%;
+
+width:60%;
+
+height:100%;
+
+background:linear-gradient(
+90deg,
+transparent,
+rgba(255,255,255,.5),
+transparent
+);
+
+transform:skewX(-25deg);
+
+}
+
+.flash-card:hover::before{
+
+animation:shine .9s;
+
+}
+
+.flash-card img{
+
+animation:floatUp 5s ease-in-out infinite;
+
+}
+
+/* ==========================================
+   HOVER IMPROVEMENTS
+========================================== */
+
+.category-grid button:hover,
+
+.brands-grid div:hover,
+
+.benefit-card:hover{
+
+box-shadow:0 18px 40px rgba(37,99,235,.18);
+
+}
+
+.newsletter-box input:focus{
+
+border:2px solid #2563eb;
+
+box-shadow:0 0 20px rgba(37,99,235,.2);
+
+}
+
+.buy-btn:active,
+
+.cart-btn:active,
+
+.sale-left button:active,
+
+.deal-content button:active{
+
+transform:scale(.97);
+
+}
+
+/* ==========================================
+   SMOOTH SCROLL
+========================================== */
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+/* ==========================================
+   RESPONSIVE - 1200px
+========================================== */
+
+@media(max-width:1200px){
+
+.sale-hero{
+
+grid-template-columns:1fr;
+
+text-align:center;
+
+padding:55px;
+
+}
+
+.sale-left p{
+
+margin:auto auto 35px;
+
+}
+
+.sale-left button{
+
+margin:auto;
+
+}
+
+.countdown-card{
+
+max-width:550px;
+
+margin:auto;
+
+}
+
+}
+
+/* ==========================================
+   RESPONSIVE - 992px
+========================================== */
+
+@media(max-width:992px){
+
+.flash-sale{
+
+padding:35px;
+
+}
+
+.sale-left h1{
+
+font-size:46px;
+
+}
+
+.timer{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.product-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.brands-grid{
+
+grid-template-columns:repeat(3,1fr);
+
+}
+
+.newsletter-box{
+
+flex-direction:column;
+
+}
+
+.newsletter-box button{
+
+width:100%;
+
+}
+
+.newsletter-box input{
+
+width:100%;
+
+}
+
+}
+
+/* ==========================================
+   RESPONSIVE - 768px
+========================================== */
+
+@media(max-width:768px){
+
+.sale-hero{
+
+padding:35px 25px;
+
+}
+
+.sale-left h1{
+
+font-size:36px;
+
+}
+
+.sale-left p{
+
+font-size:16px;
+
+}
+
+.flash-products h2,
+
+.sale-categories h2,
+
+.top-brands h2,
+
+.benefits h2{
+
+font-size:30px;
+
+}
+
+.product-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.category-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.brands-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+}
+
+.benefit-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.deal-content h1{
+
+font-size:36px;
+
+}
+
+.newsletter{
+
+padding:45px 25px;
+
+}
+
+.newsletter h1{
+
+font-size:34px;
+
+}
+
+.newsletter p{
+
+font-size:16px;
+
+}
+
+}
+
+/* ==========================================
+   RESPONSIVE - 480px
+========================================== */
+
+@media(max-width:480px){
+
+.flash-sale{
+
+padding:20px;
+
+}
+
+.sale-tag{
+
+font-size:13px;
+
+padding:10px 16px;
+
+}
+
+.sale-left h1{
+
+font-size:28px;
+
+}
+
+.sale-left p{
+
+font-size:15px;
+
+}
+
+.timer{
+
+grid-template-columns:1fr 1fr;
+
+gap:10px;
+
+}
+
+.timer h1{
+
+font-size:26px;
+
+}
+
+.timer div{
+
+padding:18px 10px;
+
+}
+
+.category-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.flash-card{
+
+padding:18px;
+
+}
+
+.flash-card img{
+
+height:200px;
+
+}
+
+.flash-card h3{
+
+font-size:18px;
+
+}
+
+.price h2{
+
+font-size:24px;
+
+}
+
+.price del{
+
+font-size:16px;
+
+}
+
+.card-buttons{
+
+flex-direction:column;
+
+}
+
+.wishlist-btn{
+
+width:100%;
+
+height:55px;
+
+}
+
+.brands-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.special-deal{
+
+padding:40px 20px;
+
+}
+
+.deal-content h1{
+
+font-size:28px;
+
+}
+
+.deal-content p{
+
+font-size:15px;
+
+}
+
+.newsletter h1{
+
+font-size:28px;
+
+}
+
+}
+
+/* ==========================================
+   CUSTOM SCROLLBAR
+========================================== */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#edf2f7;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:linear-gradient(180deg,#2563eb,#1d4ed8);
+
+border-radius:50px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#1e40af;
+
+}
